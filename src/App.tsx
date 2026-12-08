@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import logo from './assets/logo.png'
 
 type Tab = 'home' | 'schedule' | 'team'
 
@@ -14,12 +15,14 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>SKO</h1>
+        <img src={logo} alt="" className="header-logo" />
+        <h1>SK Oetingen</h1>
       </header>
 
       <main className="app-main">
         {tab === 'home' && (
-          <section className="card">
+          <section className="card welcome">
+            <img src={logo} alt="SK Oetingen logo" className="welcome-logo" />
             <h2>Welcome 👋</h2>
             <p>The app skeleton is live. Features are coming soon.</p>
           </section>

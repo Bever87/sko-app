@@ -1,6 +1,6 @@
 // Network first: when online, people always get the latest version.
 // Every successful response is cached, so the app still opens offline.
-const CACHE = 'sko-v1'
+const CACHE = 'sko-v2'
 
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()))
